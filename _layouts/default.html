@@ -1,21 +1,6 @@
 <!doctype html>
-<html lang="zh-CN" data-lang="zh">
+<html lang="en">
 <head>
-  <script>
-    (function () {
-      var l;
-      try { l = localStorage.getItem("lang"); } catch (e) {}
-      l = l || (/^zh/i.test(navigator.language) ? "zh" : "en");
-      document.documentElement.dataset.lang = l;
-      document.documentElement.lang = l === "zh" ? "zh-CN" : "en";
-    })();
-    function toggleLang() {
-      var d = document.documentElement, l = d.dataset.lang === "zh" ? "en" : "zh";
-      d.dataset.lang = l;
-      d.lang = l === "zh" ? "zh-CN" : "en";
-      try { localStorage.setItem("lang", l); } catch (e) {}
-    }
-  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
@@ -23,8 +8,7 @@
 </head>
 <body>
   <div class="corner">
-      <a class="cv" href="{{ '/cv/' | relative_url }}"{% if page.section == 'cv' %} aria-current="page"{% endif %}><span class="zh">简历</span><span class="en">CV</span></a>
-      <button type="button" class="lang" onclick="toggleLang()"><span class="zh">EN</span><span class="en">中</span></button>
+      <a class="cv" href="{{ '/cv/' | relative_url }}"{% if page.section == 'cv' %} aria-current="page"{% endif %}>CV</a>
   </div>
   <header>
     <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>

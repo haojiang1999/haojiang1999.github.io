@@ -1,12 +1,11 @@
 # ===== 只需改这里 =====
 title: "Hao Jiang"
-tagline: "特文特大学 ITC 学院 · 博士生"
-tagline_en: "PhD Candidate · ITC, University of Twente"
+tagline: "PhD Candidate · ITC, University of Twente"
 email: "haojiang199907@gmail.com"
-repo: "haojiang1999/haojiang1999.github.io"   # 用于页面底部的“编辑本页”链接
+repo: "haojiang1999/haojiang1999.github.io"   # 用于“新建动态 / 上传”链接
 links:
   - { name: "GitHub",  url: "https://github.com/haojiang1999" }
-  - { name: "Google Scholar", url: "https://scholar.google.com.hk/citations?user=SlWX0m8AAAAJ&hl=zh-CN" }
+  - { name: "Google Scholar", url: "https://scholar.google.com.hk/citations?user=SlWX0m8AAAAJ&hl=en" }
   - { name: "ResearchGate", url: "https://www.researchgate.net/profile/Hao-Jiang-114" }
 # 访问统计：在 goatcounter.com 注册后填代码（如 myname），留空则不统计
 goatcounter: ""

@@ -48,7 +48,6 @@ code { font-size: .85em; }
 footer { display: flex; justify-content: space-between; margin-top: 5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .85rem; color: var(--muted); }
 footer a { color: var(--muted); }
 
-html[data-lang="zh"] .en, html[data-lang="en"] .zh { display: none !important; }
 .corner { position: absolute; top: 1.25rem; right: 1.5rem; display: flex; align-items: center; gap: .75rem; font-size: .9rem; }
 .corner .cv { border: 1px solid var(--accent); border-radius: 3px; padding: 0 .7rem; text-decoration: none; }
 .corner .cv[aria-current] { background: var(--accent); color: var(--bg); }
@@ -60,8 +59,6 @@ html[data-lang="zh"] .en, html[data-lang="en"] .zh { display: none !important; }
 .news-item summary { display: inline; cursor: pointer; color: var(--accent); font-size: .9rem; }
 .post-body { padding: .5rem 0; }
 .intro { margin-bottom: 3rem; }
-.lang { font: inherit; font-size: .9rem; color: var(--muted); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0 .5rem; cursor: pointer; }
-.lang:hover { color: var(--accent); border-color: var(--accent); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
 .button { border: 1px solid var(--accent); border-radius: 3px; padding: .2rem 1rem; text-decoration: none; }
 .pdf { width: 100%; height: 80vh; border: 1px solid var(--rule); background: #fff; }

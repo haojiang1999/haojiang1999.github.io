@@ -2,30 +2,24 @@
 layout: default
 ---
 <section class="intro">
-  <div class="zh">
-    <p>你好，我是 {{ site.title }}，目前在荷兰特文特大学 ITC 学院（地理信息科学与对地观测学院）读博士。</p>
-    <p>此前在北京师范大学获得摄影测量与遥感硕士学位，在西南科技大学获得测绘工程学士学位。</p>
-  </div>
-  <div class="en">
-    <p>Hi, I'm {{ site.title }}, a PhD candidate at the Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente, the Netherlands.</p>
+      <p>Hi, I'm {{ site.title }}, a PhD candidate at the Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente, the Netherlands.</p>
     <p>I received my M.S. in Photogrammetry and Remote Sensing from Beijing Normal University and my B.S. in Surveying Engineering from Southwest University of Science and Technology.</p>
-  </div>
   <p class="meta"><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% for l in site.links %} · <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
 </section>
 
-<h2><span class="zh">动态</span><span class="en">News</span></h2>
+<h2>News</h2>
 <p class="post-tools">
-  <a id="new-post" href="https://github.com/{{ site.repo }}/new/main/_posts"><span class="zh">＋ 新建动态</span><span class="en">＋ Add news</span></a>
-  <a href="https://github.com/{{ site.repo }}/upload/main/_posts"><span class="zh">↑ 上传 .md</span><span class="en">↑ Upload .md</span></a>
+  <a id="new-post" href="https://github.com/{{ site.repo }}/new/main/_posts">＋ Add news</a>
+  <a href="https://github.com/{{ site.repo }}/upload/main/_posts">↑ Upload .md</a>
 </p>
 <script>
-  // 点击时用当天日期预填文件名和开头模板
+  // Prefill today's date and a starter template on click
   document.getElementById("new-post").addEventListener("click", function () {
     var d = new Date(), pad = function (n) { return String(n).padStart(2, "0"); };
     var day = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
     this.href = this.href.split("?")[0]
       + "?filename=" + encodeURIComponent(day + "-title.md")
-      + "&value=" + encodeURIComponent("---\ntitle: 一句话中文动态\ntitle_en: One-line news in English\nlink: \n---\n\n");
+      + "&value=" + encodeURIComponent("---\ntitle: One-line news in English\nlink: \n---\n\n");
   });
 </script>
 <div class="news">
@@ -36,10 +30,10 @@ layout: default
   {% assign body = post.content | strip_html | strip %}
   <div class="news-item">
     <div>
-      {% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}
-      {% if post.link %}<a href="{{ post.link }}"><span class="zh">链接</span><span class="en">link</span> ↗</a>{% endif %}
+      {{ post.title }}
+      {% if post.link %}<a href="{{ post.link }}">link ↗</a>{% endif %}
       {% if body != "" or post.content contains "<img" %}
-      <details><summary><span class="zh">…更多</span><span class="en">…more</span></summary><div class="post-body">{{ post.content }}</div></details>
+      <details><summary>…more</summary><div class="post-body">{{ post.content }}</div></details>
       {% endif %}
     </div>
     <time>{{ post.date | date: "%b %d" }}</time>
@@ -47,7 +41,7 @@ layout: default
 {% endfor %}
 </div>
 
-<h2><span class="zh">论文</span><span class="en">Papers</span></h2>
+<h2>Papers</h2>
 <ol class="papers" reversed>
 {% for p in site.data.papers %}
   <li>
