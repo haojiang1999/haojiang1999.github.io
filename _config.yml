@@ -1,8 +1,8 @@
 # ===== 只需改这里 =====
-title: "Your Name"
-tagline: "某某大学 · 博士生"
-tagline_en: "PhD student · University of Somewhere"
-email: "you@example.com"
+title: "Hao Jiang"
+tagline: "特文特大学 ITC 学院 · 博士生"
+tagline_en: "PhD Candidate · ITC, University of Twente"
+email: "haojiang199907@gmail.com"
 repo: "haojiang1999/haojiang1999.github.io"   # 用于页面底部的“编辑本页”链接
 links:
   - { name: "GitHub",  url: "https://github.com/haojiang1999" }
