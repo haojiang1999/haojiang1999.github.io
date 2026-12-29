@@ -2,29 +2,33 @@
 % Escape these characters in text: & % $ # _  ->  \& \% \$ \# \_
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \newcommand{\sect}[1]{\bigskip{\large\bfseries #1}\par\smallskip\hrule\medskip}
+\newcommand{\me}{\textbf{Jiang, H.}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
 
 \begin{document}
-{\LARGE\bfseries Your Name}\par
-\href{mailto:you@example.com}{you@example.com}
+{\LARGE\bfseries Hao Jiang}\par\smallskip
+\href{https://haojiang1999.github.io}{haojiang1999.github.io}
 
 \sect{Education}
-\textbf{PhD in Something}, University of Somewhere \hfill 2025 -- now\par
-Advisor: Prof. A. Person\par\medskip
-\textbf{MSc in Something}, Another University \hfill 2022 -- 2025
+\textbf{M.S. in Photogrammetry and Remote Sensing} \hfill 2021 -- 2024\par
+Beijing Normal University, Beijing, China\par\medskip
+\textbf{B.S. in Surveying Engineering} \hfill 2017 -- 2021\par
+Southwest University of Science and Technology, Mianyang, China
 
-\sect{Experience}
-\textbf{Research Intern}, Some Lab \hfill 2024
-\begin{itemize}
-  \item What you did, which method, what came out.
-\end{itemize}
+\sect{Journal Articles}
+\begin{enumerate}[leftmargin=*,label={[\arabic*]}]
+  \item Han, D., Liu, J., Zhang, R., Liu, Z., Guo, T., \me, Wang, J., Zhao, H., Ren, S., \& Yang, P. (2023). Evaluation of the SAIL radiative transfer model for simulating canopy reflectance of row crop canopies. \emph{Remote Sensing}, 15(23), 5433. \doi{10.3390/rs15235433}
+  \item \me, Liu, Z., Wang, J., Yang, P., Zhang, R., Zhang, X., \& Zheng, P. (2023). Combining chlorophyll fluorescence and vegetation reflectance indices to estimate non-photochemical quenching (NPQ) of rice at the leaf scale. \emph{Remote Sensing}, 15(17), 4222. \doi{10.3390/rs15174222}
+  \item Liu, Z., He, X., Yang, P., \me, Xu, S., Zhao, H., Ren, S., \& Chen, M. (2023). Diurnal pattern of sun-induced chlorophyll fluorescence as reliable indicators of crop water stress. \emph{IEEE Geoscience and Remote Sensing Letters}, 20, 1--5. \doi{10.1109/LGRS.2023.3300149}
+  \item Chen, Z., Liu, Z., Han, S., \me, Xu, S., Zhao, H., \& Ren, S. (2022). Using the diurnal variation characteristics of effective quantum yield of PSII photochemistry for drought stress detection in maize. \emph{Ecological Indicators}, 138, 108842. \doi{10.1016/j.ecolind.2022.108842}
+  \item Han, S., Liu, Z., Chen, Z., \me, Xu, S., Zhao, H., \& Ren, S. (2022). Using high-frequency PAR measurements to assess the quality of the SIF derived from continuous field observations. \emph{Remote Sensing}, 14(9), 2083. \doi{10.3390/rs14092083}
+\end{enumerate}
 
-\sect{Awards}
-Some Scholarship, 2023
-
-\sect{Skills}
-Python, MATLAB, \LaTeX
+\sect{Patent}
+\me, Liu, Z., Wang, J., \& Han, S. (2023). Fluorescence active and passive concurrent measurement leaf-clip holder. Chinese utility model patent CN 218629517 U (ZL 2022 2 2959068.5).
 \end{document}
