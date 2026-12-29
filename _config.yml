@@ -6,7 +6,8 @@ email: "you@example.com"
 repo: "haojiang1999/haojiang1999.github.io"   # 用于页面底部的“编辑本页”链接
 links:
   - { name: "GitHub",  url: "https://github.com/haojiang1999" }
-  - { name: "Scholar", url: "https://scholar.google.com/" }
+  - { name: "Google Scholar", url: "https://scholar.google.com.hk/citations?user=SlWX0m8AAAAJ&hl=zh-CN" }
+  - { name: "ResearchGate", url: "https://www.researchgate.net/profile/Hao-Jiang-114" }
 # 访问统计：在 goatcounter.com 注册后填代码（如 myname），留空则不统计
 goatcounter: ""
 # =====================

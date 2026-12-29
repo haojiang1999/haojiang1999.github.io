@@ -1,4 +1,9 @@
 # 新论文加在最上面，照下面的格式写。自己的名字用 <b></b> 加粗。
+- title: "Integrating diurnal physiological and structural variations in SIF for enhanced daily drought detection in maize"
+  authors: "Wang, J., Liu, Z., <b>Jiang, H.</b>, Yang, P., Xu, S., Guo, T., Zhang, R., Han, D., & Zhao, H."
+  venue: "Remote Sensing 17(4), 565"
+  year: 2025
+  doi: "10.3390/rs17040565"
 - title: "Evaluation of the SAIL radiative transfer model for simulating canopy reflectance of row crop canopies"
   authors: "Han, D., Liu, J., Zhang, R., Liu, Z., Guo, T., <b>Jiang, H.</b>, Wang, J., Zhao, H., Ren, S., & Yang, P."
   venue: "Remote Sensing 15(23), 5433"

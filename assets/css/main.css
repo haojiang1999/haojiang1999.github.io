@@ -53,6 +53,12 @@ html[data-lang="zh"] .en, html[data-lang="en"] .zh { display: none !important; }
 .corner .cv { border: 1px solid var(--accent); border-radius: 3px; padding: 0 .7rem; text-decoration: none; }
 .corner .cv[aria-current] { background: var(--accent); color: var(--bg); }
 .post-tools { display: flex; gap: 1.25rem; margin: -.5rem 0 .5rem; font-size: .9rem; }
+.posts li { display: block; }
+.posts summary { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; align-items: baseline; cursor: pointer; list-style: none; }
+.posts summary::-webkit-details-marker { display: none; }
+.posts summary:hover, .posts details[open] summary { color: var(--accent); }
+.post-body { padding: .5rem 0 1rem; }
+@media (max-width: 32rem) { .posts summary { grid-template-columns: 1fr; gap: 0; } }
 .intro { margin-bottom: 3rem; }
 .lang { font: inherit; font-size: .9rem; color: var(--muted); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0 .5rem; cursor: pointer; }
 .lang:hover { color: var(--accent); border-color: var(--accent); }

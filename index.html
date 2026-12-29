@@ -28,9 +28,14 @@ layout: default
       + "&value=" + encodeURIComponent("---\ntitle: 标题\n---\n\n正文\n");
   });
 </script>
-<ul class="list">
+<ul class="list posts">
 {% for post in site.posts %}
-  <li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}</a></li>
+  <li>
+    <details>
+      <summary><time>{{ post.date | date: "%Y-%m-%d" }}</time><span>{% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}</span></summary>
+      <div class="post-body">{{ post.content }}</div>
+    </details>
+  </li>
 {% endfor %}
 </ul>
 
