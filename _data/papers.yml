@@ -1,14 +1,26 @@
-# 新论文加在最上面。pdf / arxiv / code / note 可省略。
-- title: "An Example Paper Title"
-  authors: "Your Name, Co Author"
-  venue: "Journal of Examples"
-  year: 2026
-  arxiv: "https://arxiv.org/"
-  code: "https://github.com/"
-  note: "一句话说明这篇论文解决了什么问题。"
-  note_en: "One sentence on what problem this paper solves."
-- title: "Another Example Paper"
-  authors: "Co Author, Your Name"
-  venue: "Conference on Placeholders"
-  year: 2025
-  pdf: "https://example.com/paper.pdf"
+# 新论文加在最上面，照下面的格式写。自己的名字用 <b></b> 加粗。
+- title: "Evaluation of the SAIL radiative transfer model for simulating canopy reflectance of row crop canopies"
+  authors: "Han, D., Liu, J., Zhang, R., Liu, Z., Guo, T., <b>Jiang, H.</b>, Wang, J., Zhao, H., Ren, S., & Yang, P."
+  venue: "Remote Sensing 15(23), 5433"
+  year: 2023
+  doi: "10.3390/rs15235433"
+- title: "Combining chlorophyll fluorescence and vegetation reflectance indices to estimate non-photochemical quenching (NPQ) of rice at the leaf scale"
+  authors: "<b>Jiang, H.</b>, Liu, Z., Wang, J., Yang, P., Zhang, R., Zhang, X., & Zheng, P."
+  venue: "Remote Sensing 15(17), 4222"
+  year: 2023
+  doi: "10.3390/rs15174222"
+- title: "Diurnal pattern of sun-induced chlorophyll fluorescence as reliable indicators of crop water stress"
+  authors: "Liu, Z., He, X., Yang, P., <b>Jiang, H.</b>, Xu, S., Zhao, H., Ren, S., & Chen, M."
+  venue: "IEEE Geoscience and Remote Sensing Letters 20, 1–5"
+  year: 2023
+  doi: "10.1109/LGRS.2023.3300149"
+- title: "Using the diurnal variation characteristics of effective quantum yield of PSII photochemistry for drought stress detection in maize"
+  authors: "Chen, Z., Liu, Z., Han, S., <b>Jiang, H.</b>, Xu, S., Zhao, H., & Ren, S."
+  venue: "Ecological Indicators 138, 108842"
+  year: 2022
+  doi: "10.1016/j.ecolind.2022.108842"
+- title: "Using high-frequency PAR measurements to assess the quality of the SIF derived from continuous field observations"
+  authors: "Han, S., Liu, Z., Chen, Z., <b>Jiang, H.</b>, Xu, S., Zhao, H., & Ren, S."
+  venue: "Remote Sensing 14(9), 2083"
+  year: 2022
+  doi: "10.3390/rs14092083"

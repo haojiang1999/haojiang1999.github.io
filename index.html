@@ -33,3 +33,13 @@ layout: default
   <li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}</a></li>
 {% endfor %}
 </ul>
+
+<h2><span class="zh">论文</span><span class="en">Papers</span></h2>
+<ol class="papers" reversed>
+{% for p in site.data.papers %}
+  <li>
+    <div class="paper-title"><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a></div>
+    <div class="meta">{{ p.authors }}<br><em>{{ p.venue }}</em>, {{ p.year }}</div>
+  </li>
+{% endfor %}
+</ol>

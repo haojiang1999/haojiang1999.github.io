@@ -15,10 +15,6 @@ a:hover { text-decoration-color: currentColor; }
 
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 2rem; margin-bottom: 3rem; padding-bottom: 1rem; border-bottom: 3px double var(--rule); }
 .name { font-size: 2.1rem; letter-spacing: .01em; color: var(--fg); text-decoration: none; }
-nav { display: flex; gap: 1.6rem; font-variant: small-caps; letter-spacing: .06em; font-size: 1.1rem; }
-nav a { color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
-nav a:hover { color: var(--fg); }
-nav a[aria-current] { color: var(--fg); border-bottom-color: var(--accent); }
 
 h1 { font-size: 1.75rem; font-weight: 500; line-height: 1.35; margin: 0 0 1rem; }
 h2 { font-size: 1.05rem; font-weight: 600; font-variant: small-caps; letter-spacing: .08em; color: var(--accent); margin: 3rem 0 1rem; display: flex; align-items: center; gap: 1rem; }
@@ -42,7 +38,10 @@ code { font-size: .85em; }
 .papers { padding-left: 1.75rem; }
 .papers li { margin-bottom: 1.75rem; }
 .papers li::marker { color: var(--muted); font-size: .9rem; }
-.paper-title { font-size: 1.1rem; font-weight: 600; line-height: 1.5; }
+.paper-title { font-size: 1rem; line-height: 1.5; }
+.paper-title a { color: var(--fg); }
+.paper-title a:hover { color: var(--accent); }
+.papers .meta { font-size: .9rem; }
 .note { font-size: .95rem; }
 
 
@@ -71,5 +70,5 @@ html[data-lang="zh"] .en, html[data-lang="en"] .zh { display: none !important; }
 @media print {
   :root { --bg:#fff; --fg:#000; --muted:#444; --accent:#000; --rule:#bbb; }
   body { padding: 0; font-size: 11pt; max-width: none; }
-  nav, footer, .corner { display: none; }
+  footer, .corner { display: none; }
 }
