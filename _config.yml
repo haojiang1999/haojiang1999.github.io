@@ -11,6 +11,9 @@ links:
 goatcounter: ""
 # =====================
 exclude: [cv-src]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
 timezone: Europe/Amsterdam
 permalink: /posts/:year-:month-:day-:title/
 markdown: kramdown

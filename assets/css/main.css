@@ -53,6 +53,7 @@ html[data-lang="zh"] .en, html[data-lang="en"] .zh { display: none !important; }
 .corner { position: absolute; top: 1.25rem; right: 1.5rem; display: flex; align-items: center; gap: .75rem; font-size: .9rem; }
 .corner .cv { border: 1px solid var(--accent); border-radius: 3px; padding: 0 .7rem; text-decoration: none; }
 .corner .cv[aria-current] { background: var(--accent); color: var(--bg); }
+.post-tools { display: flex; gap: 1.25rem; margin: -.5rem 0 .5rem; font-size: .9rem; }
 .intro { margin-bottom: 3rem; }
 .lang { font: inherit; font-size: .9rem; color: var(--muted); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0 .5rem; cursor: pointer; }
 .lang:hover { color: var(--accent); border-color: var(--accent); }

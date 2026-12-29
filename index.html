@@ -14,6 +14,20 @@ layout: default
 </section>
 
 <h2><span class="zh">文章</span><span class="en">Posts</span></h2>
+<p class="post-tools">
+  <a id="new-post" href="https://github.com/{{ site.repo }}/new/main/_posts"><span class="zh">＋ 新建文章</span><span class="en">＋ New post</span></a>
+  <a href="https://github.com/{{ site.repo }}/upload/main/_posts"><span class="zh">↑ 上传 .md</span><span class="en">↑ Upload .md</span></a>
+</p>
+<script>
+  // 点击时用当天日期预填文件名和开头模板
+  document.getElementById("new-post").addEventListener("click", function () {
+    var d = new Date(), pad = function (n) { return String(n).padStart(2, "0"); };
+    var day = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+    this.href = this.href.split("?")[0]
+      + "?filename=" + encodeURIComponent(day + "-title.md")
+      + "&value=" + encodeURIComponent("---\ntitle: 标题\n---\n\n正文\n");
+  });
+</script>
 <ul class="list">
 {% for post in site.posts %}
   <li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}</a></li>
