@@ -25,19 +25,27 @@ layout: default
     var day = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
     this.href = this.href.split("?")[0]
       + "?filename=" + encodeURIComponent(day + "-title.md")
-      + "&value=" + encodeURIComponent("---\ntitle: 标题\n---\n\n正文\n");
+      + "&value=" + encodeURIComponent("---\ntitle: 一句话中文动态\ntitle_en: One-line news in English\nlink: \n---\n\n");
   });
 </script>
-<ul class="list posts">
+<div class="news">
+{% assign year = "" %}
 {% for post in site.posts %}
-  <li>
-    <details>
-      <summary><time>{{ post.date | date: "%Y-%m-%d" }}</time><span>{% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}</span></summary>
-      <div class="post-body">{{ post.content }}</div>
-    </details>
-  </li>
+  {% assign y = post.date | date: "%Y" %}
+  {% if y != year %}<h3>{{ y }}</h3>{% assign year = y %}{% endif %}
+  {% assign body = post.content | strip_html | strip %}
+  <div class="news-item">
+    <div>
+      {% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}
+      {% if post.link %}<a href="{{ post.link }}"><span class="zh">链接</span><span class="en">link</span> ↗</a>{% endif %}
+      {% if body != "" or post.content contains "<img" %}
+      <details><summary><span class="zh">…更多</span><span class="en">…more</span></summary><div class="post-body">{{ post.content }}</div></details>
+      {% endif %}
+    </div>
+    <time>{{ post.date | date: "%b %d" }}</time>
+  </div>
 {% endfor %}
-</ul>
+</div>
 
 <h2><span class="zh">论文</span><span class="en">Papers</span></h2>
 <ol class="papers" reversed>
