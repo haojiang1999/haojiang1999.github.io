@@ -23,17 +23,11 @@ img { max-width: 100%; height: auto; border-radius: 3px; }
 blockquote { margin: 1.75rem 0; padding-left: 1.25rem; border-left: 2px solid var(--accent); color: var(--muted); }
 code { font-size: .85em; }
 
-.meta, .date, .note, time, .when { color: var(--muted); }
+.meta, .date, time { color: var(--muted); }
 .meta { font-size: .95rem; margin-top: 0; }
 .date { margin: -.75rem 0 2rem; font-size: .95rem; }
 
-.list { list-style: none; padding: 0; }
-.list li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; align-items: baseline; padding: .45rem 0; border-bottom: 1px dotted var(--rule); }
-.list time { font-size: .9rem; font-variant-numeric: tabular-nums; }
-.list a { color: var(--fg); }
-.list a:hover { color: var(--accent); }
 
-.when { float: right; font-size: .9rem; font-style: italic; }
 
 .papers { padding-left: 1.75rem; }
 .papers li { margin-bottom: 1.75rem; }
@@ -42,16 +36,15 @@ code { font-size: .85em; }
 .paper-title a { color: var(--fg); }
 .paper-title a:hover { color: var(--accent); }
 .papers .meta { font-size: .9rem; }
-.note { font-size: .95rem; }
 
 
-footer { display: flex; justify-content: space-between; margin-top: 5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .85rem; color: var(--muted); }
+footer { margin-top: 5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .85rem; color: var(--muted); }
 footer a { color: var(--muted); }
 
 .corner { position: absolute; top: 1.25rem; right: 1.5rem; display: flex; align-items: center; gap: .75rem; font-size: .9rem; }
 .corner .cv { border: 1px solid var(--accent); border-radius: 3px; padding: 0 .7rem; text-decoration: none; }
 .corner .cv[aria-current] { background: var(--accent); color: var(--bg); }
-.post-tools { display: flex; gap: 1.25rem; margin: -.5rem 0 .5rem; font-size: .9rem; }
+.post-tools { margin: -.5rem 0 .5rem; font-size: .9rem; }
 .news h3 { font-size: 1rem; margin: 1.25rem 0 .25rem; }
 .news-item { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .45rem 0; border-bottom: 1px dotted var(--rule); }
 .news-item time { flex: none; font-size: .9rem; font-style: italic; }
@@ -67,8 +60,6 @@ footer a { color: var(--muted); }
   .pdf { display: none; }
   body { padding-top: 2rem; font-size: 17px; }
   header { flex-direction: column; }
-  .list li { grid-template-columns: 1fr; gap: 0; }
-  .when { float: none; display: block; }
 }
 @media print {
   :root { --bg:#fff; --fg:#000; --muted:#444; --accent:#000; --rule:#bbb; }

@@ -1,8 +1,7 @@
 # ===== 只需改这里 =====
 title: "Hao Jiang"
-tagline: "PhD Candidate · ITC, University of Twente"
 email: "haojiang199907@gmail.com"
-repo: "haojiang1999/haojiang1999.github.io"   # 用于“新建动态 / 上传”链接
+repo: "haojiang1999/haojiang1999.github.io"   # 用于“Add news”链接
 links:
   - { name: "GitHub",  url: "https://github.com/haojiang1999" }
   - { name: "Google Scholar", url: "https://scholar.google.com.hk/citations?user=SlWX0m8AAAAJ&hl=en" }
