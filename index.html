@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<section class="intro">
+  <div class="zh">
+    <p>你好，我是 {{ site.title }}，{{ site.tagline }}。</p>
+    <p>在这里写你的自我介绍：研究什么、从哪里来、平时喜欢做什么。（改 <code>index.html</code> 里的这段话）</p>
+  </div>
+  <div class="en">
+    <p>Hi, I'm {{ site.title }}, {{ site.tagline_en }}.</p>
+    <p>Introduce yourself here: what you work on, where you are from, what you enjoy. (Edit this in <code>index.html</code>)</p>
+  </div>
+  <p class="meta"><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% for l in site.links %} · <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+</section>
+
+<h2><span class="zh">文章</span><span class="en">Posts</span></h2>
+<ul class="list">
+{% for post in site.posts %}
+  <li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{% if post.title_en %}<span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en }}</span>{% else %}{{ post.title }}{% endif %}</a></li>
+{% endfor %}
+</ul>

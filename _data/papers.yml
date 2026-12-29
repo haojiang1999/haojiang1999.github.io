@@ -1,0 +1,14 @@
+# 新论文加在最上面。pdf / arxiv / code / note 可省略。
+- title: "An Example Paper Title"
+  authors: "Your Name, Co Author"
+  venue: "Journal of Examples"
+  year: 2026
+  arxiv: "https://arxiv.org/"
+  code: "https://github.com/"
+  note: "一句话说明这篇论文解决了什么问题。"
+  note_en: "One sentence on what problem this paper solves."
+- title: "Another Example Paper"
+  authors: "Co Author, Your Name"
+  venue: "Conference on Placeholders"
+  year: 2025
+  pdf: "https://example.com/paper.pdf"

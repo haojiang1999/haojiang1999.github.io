@@ -1,0 +1,16 @@
+# ===== 只需改这里 =====
+title: "Your Name"
+tagline: "某某大学 · 博士生"
+tagline_en: "PhD student · University of Somewhere"
+email: "you@example.com"
+repo: "haojiang1999/haojiang1999.github.io"   # 用于页面底部的“编辑本页”链接
+links:
+  - { name: "GitHub",  url: "https://github.com/haojiang1999" }
+  - { name: "Scholar", url: "https://scholar.google.com/" }
+# 访问统计：在 goatcounter.com 注册后填代码（如 myname），留空则不统计
+goatcounter: ""
+# =====================
+exclude: [cv-src]
+timezone: Europe/Amsterdam
+permalink: /posts/:year-:month-:day-:title/
+markdown: kramdown

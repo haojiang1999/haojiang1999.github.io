@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <script>
+    (function () {
+      var l;
+      try { l = localStorage.getItem("lang"); } catch (e) {}
+      l = l || (/^zh/i.test(navigator.language) ? "zh" : "en");
+      document.documentElement.dataset.lang = l;
+      document.documentElement.lang = l === "zh" ? "zh-CN" : "en";
+    })();
+    function toggleLang() {
+      var d = document.documentElement, l = d.dataset.lang === "zh" ? "en" : "zh";
+      d.dataset.lang = l;
+      d.lang = l === "zh" ? "zh-CN" : "en";
+      try { localStorage.setItem("lang", l); } catch (e) {}
+    }
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <div class="corner">
+      <a class="cv" href="{{ '/cv/' | relative_url }}"{% if page.section == 'cv' %} aria-current="page"{% endif %}><span class="zh">简历</span><span class="en">CV</span></a>
+      <button type="button" class="lang" onclick="toggleLang()"><span class="zh">EN</span><span class="en">中</span></button>
+  </div>
+  <header>
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>
+      <a href="{{ '/papers/' | relative_url }}"{% if page.section == 'papers' %} aria-current="page"{% endif %}><span class="zh">论文</span><span class="en">Papers</span></a>
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer>
+    <span>© {{ site.title }}</span>
+    <a href="https://github.com/{{ site.repo }}/edit/main/{{ page.path }}"><span class="zh">编辑本页</span><span class="en">Edit this page</span></a>
+  </footer>
+  {% if site.goatcounter and site.goatcounter != "" %}
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {% endif %}
+</body>
+</html>

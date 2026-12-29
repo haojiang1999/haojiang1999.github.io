@@ -1,0 +1,74 @@
+/* 配色只需改这里 */
+:root { --bg:#faf8f3; --fg:#23211d; --muted:#7d776b; --accent:#8c2f1f; --rule:#e4ded1; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#171614; --fg:#e4e0d6; --muted:#948e81; --accent:#e59a7f; --rule:#322f2a; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  max-width: 46rem; margin: 0 auto; padding: 4rem 1.5rem 2rem;
+  background: var(--bg); color: var(--fg);
+  font: 18px/1.75 "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Source Han Serif SC", "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", SimSun, serif;
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+a:hover { text-decoration-color: currentColor; }
+
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 2rem; margin-bottom: 3rem; padding-bottom: 1rem; border-bottom: 3px double var(--rule); }
+.name { font-size: 2.1rem; letter-spacing: .01em; color: var(--fg); text-decoration: none; }
+nav { display: flex; gap: 1.6rem; font-variant: small-caps; letter-spacing: .06em; font-size: 1.1rem; }
+nav a { color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
+nav a:hover { color: var(--fg); }
+nav a[aria-current] { color: var(--fg); border-bottom-color: var(--accent); }
+
+h1 { font-size: 1.75rem; font-weight: 500; line-height: 1.35; margin: 0 0 1rem; }
+h2 { font-size: 1.05rem; font-weight: 600; font-variant: small-caps; letter-spacing: .08em; color: var(--accent); margin: 3rem 0 1rem; display: flex; align-items: center; gap: 1rem; }
+h2::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+img { max-width: 100%; height: auto; border-radius: 3px; }
+blockquote { margin: 1.75rem 0; padding-left: 1.25rem; border-left: 2px solid var(--accent); color: var(--muted); }
+code { font-size: .85em; }
+
+.meta, .date, .note, time, .when { color: var(--muted); }
+.meta { font-size: .95rem; margin-top: 0; }
+.date { margin: -.75rem 0 2rem; font-size: .95rem; }
+
+.list { list-style: none; padding: 0; }
+.list li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; align-items: baseline; padding: .45rem 0; border-bottom: 1px dotted var(--rule); }
+.list time { font-size: .9rem; font-variant-numeric: tabular-nums; }
+.list a { color: var(--fg); }
+.list a:hover { color: var(--accent); }
+
+.when { float: right; font-size: .9rem; font-style: italic; }
+
+.papers { padding-left: 1.75rem; }
+.papers li { margin-bottom: 1.75rem; }
+.papers li::marker { color: var(--muted); font-size: .9rem; }
+.paper-title { font-size: 1.1rem; font-weight: 600; line-height: 1.5; }
+.note { font-size: .95rem; }
+
+
+footer { display: flex; justify-content: space-between; margin-top: 5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .85rem; color: var(--muted); }
+footer a { color: var(--muted); }
+
+html[data-lang="zh"] .en, html[data-lang="en"] .zh { display: none !important; }
+.corner { position: absolute; top: 1.25rem; right: 1.5rem; display: flex; align-items: center; gap: .75rem; font-size: .9rem; }
+.corner .cv { border: 1px solid var(--accent); border-radius: 3px; padding: 0 .7rem; text-decoration: none; }
+.corner .cv[aria-current] { background: var(--accent); color: var(--bg); }
+.intro { margin-bottom: 3rem; }
+.lang { font: inherit; font-size: .9rem; color: var(--muted); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0 .5rem; cursor: pointer; }
+.lang:hover { color: var(--accent); border-color: var(--accent); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
+.button { border: 1px solid var(--accent); border-radius: 3px; padding: .2rem 1rem; text-decoration: none; }
+.pdf { width: 100%; height: 80vh; border: 1px solid var(--rule); background: #fff; }
+
+@media (max-width: 32rem) {
+  .pdf { display: none; }
+  body { padding-top: 2rem; font-size: 17px; }
+  header { flex-direction: column; }
+  .list li { grid-template-columns: 1fr; gap: 0; }
+  .when { float: none; display: block; }
+}
+@media print {
+  :root { --bg:#fff; --fg:#000; --muted:#444; --accent:#000; --rule:#bbb; }
+  body { padding: 0; font-size: 11pt; max-width: none; }
+  nav, footer, .corner { display: none; }
+}

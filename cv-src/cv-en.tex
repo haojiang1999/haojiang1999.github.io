@@ -1,0 +1,30 @@
+% English CV. Edit and commit; the PDF is rebuilt automatically.
+% Escape these characters in text: & % $ # _  ->  \& \% \$ \# \_
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\sect}[1]{\bigskip{\large\bfseries #1}\par\smallskip\hrule\medskip}
+
+\begin{document}
+{\LARGE\bfseries Your Name}\par
+\href{mailto:you@example.com}{you@example.com}
+
+\sect{Education}
+\textbf{PhD in Something}, University of Somewhere \hfill 2025 -- now\par
+Advisor: Prof. A. Person\par\medskip
+\textbf{MSc in Something}, Another University \hfill 2022 -- 2025
+
+\sect{Experience}
+\textbf{Research Intern}, Some Lab \hfill 2024
+\begin{itemize}
+  \item What you did, which method, what came out.
+\end{itemize}
+
+\sect{Awards}
+Some Scholarship, 2023
+
+\sect{Skills}
+Python, MATLAB, \LaTeX
+\end{document}
